@@ -1,0 +1,13 @@
+node_modules/
+.firebase/
+.firebaserc
+firestore.rules
+.env*
+*.log
+*.sqlite*
+*serviceAccount*.json
+*adminsdk*.json
+import.json
+public/app.js
+public/demo.js
+public/demo.html

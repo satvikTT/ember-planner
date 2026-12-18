@@ -1,0 +1,1 @@
+{"name":"ember-planner","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --experimental-strip-types --test tests/planner.test.mjs","demo":"npm run build && node scripts/preview.mjs"},"dependencies":{"react":"19.2.6","react-dom":"19.2.6","lucide-react":"1.31.0"},"devDependencies":{"esbuild":"0.28.0"}}

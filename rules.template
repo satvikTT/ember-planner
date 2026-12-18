@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  match /users/{uid}/entries/{key} {
+   allow read, write: if request.auth != null && request.auth.uid == uid
+     && request.auth.token.email_verified == true
+     && request.auth.token.firebase.sign_in_provider == 'google.com'
+     && request.auth.token.email == 'OWNER_EMAIL';
+  }
+ }
+}
